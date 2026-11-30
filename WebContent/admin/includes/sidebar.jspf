@@ -1,0 +1,32 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
+<aside class="admin-sidebar" id="adminSidebar">
+    <div class="admin-brand">
+        <span class="brand-mark">S</span>
+        <span class="brand-text">
+            <span class="brand-name">Shopping</span>
+            <span class="brand-sub">Admin Console</span>
+        </span>
+    </div>
+
+    <nav class="admin-nav" aria-label="后台导航">
+        <span class="admin-nav-label">管理</span>
+        <a href="${ctx}/admin/dashboard" class="${activeNav == 'dashboard' ? 'active' : ''}">
+            <span class="nav-index">01</span> 数据看板
+        </a>
+        <a href="${ctx}/admin/products" class="${activeNav == 'products' ? 'active' : ''}">
+            <span class="nav-index">02</span> 商品管理
+        </a>
+        <a href="${ctx}/admin/orders" class="${activeNav == 'orders' ? 'active' : ''}">
+            <span class="nav-index">03</span> 订单管理
+        </a>
+        <a href="${ctx}/admin/users" class="${activeNav == 'users' ? 'active' : ''}">
+            <span class="nav-index">04</span> 用户管理
+        </a>
+    </nav>
+
+    <div class="admin-sidebar-foot">
+        <div><a href="${ctx}/index.jsp">返回商城前台</a></div>
+        <div><a href="${ctx}/admin/logout">退出管理员账号</a></div>
+    </div>
+</aside>

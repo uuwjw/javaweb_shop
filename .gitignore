@@ -1,0 +1,18 @@
+# 编译与部署输出（由 IDE 自动生成）
+build/
+*.class
+
+# IDE 配置与缓存
+.idea/
+.metadata/
+.settings/
+*.iml
+
+# 临时与备份文件
+*.tmp
+*_temp.java
+*.bak
+
+# 系统文件
+.DS_Store
+Thumbs.db
